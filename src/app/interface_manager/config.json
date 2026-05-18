@@ -1,0 +1,15 @@
+{
+    "base_url": "http://localhost:8000",
+    "application_type": "API",
+    "debug": "True",
+    "ollama_server_url": "http://localhost:11434",
+    "server_url": "http://localhost:3000",
+    "whatsapp_url": "https://web.whatsapp.com",
+    "action": "send_all_prompts",
+    "run_mode": "single_window",
+    "agent_name": "gpt-4.1-mini",
+    "application_name": "Vaidya AI",
+    "application_url": "https://api.openai.com/v1",
+    "headless": "False",
+    "provider": "OPENAI"
+}

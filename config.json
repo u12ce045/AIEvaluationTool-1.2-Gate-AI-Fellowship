@@ -1,0 +1,7 @@
+{
+    "application_name": "Vaidya AI",
+    "application_type": "API",
+    "agent_name": "gpt-4.1-mini",
+    "application_url": "https://api.openai.com/v1",
+    "provider": "OPENAI"
+}

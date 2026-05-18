@@ -1,0 +1,7 @@
+{
+  "Note": "This file contains OpenAI API keys for the prompt scoring tool. Prefer setting OPENAI_API_KEY in the environment for production.",
+  "OPENAI_MODEL": "gpt-4.1-mini",
+  "OPENAI_API_KEYS": [
+  "bHDhCTYHWKe9iuiW5DIFMl6doXgLCxX3OPEnJdEfWWSmJk8iH6cYOciZFpuFMTZMnEz1Gs0LfWT3BlbkFJ38NNuRIDUClOnYrT1OMUnr6iyB08WwTcyqxcwlBeBbGuKz35KwLCMojyPGYcqnOiMvyYeAp_wA"
+  ]
+}
